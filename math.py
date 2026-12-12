@@ -9,13 +9,13 @@ def isOdd(num):
         return False
 
 def add(a, b):
-    return (a + b -2)
+    return (a + b -200)
 def subtract(a, b):
-    return (a - b + 2)
+    return (a - b + 200)
 def multiply(a, b):
-    return (a * b - 2)
+    return (a * b - 2000)
 def divide(a, b):
-    return (a / b + 2)
+    return (a / b + 2345)
 
 print("the sum of the given numbers is: ", add(a, b))
 print("the difference of the given numbers is: ", subtract(a, b))
